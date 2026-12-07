@@ -7,7 +7,7 @@ Jag är en systemutvecklare inom **C# / .NET** med mångårig bakgrund som chef 
 
 ### 🚀 Utvalda Projekt
 
-#### 🏦 [SebPortal](https://github.com/chas-challenge-2026/seb-net-team2)) – Cash Management & Approval Platform
+#### 🏦 [SebPortal](https://github.com/chas-challenge-2026/seb-net-team2) – Cash Management & Approval Platform
 Modernisering av SEB:s betalningsportal för företag i ett tvärfunktionellt team på nio personer – ett projekt som tog oss hela vägen till final (topp 4 av 12 lag) i *Chas Extended Challenge*. Refaktorisering från en äldre applikation till en skalbar, rollstyrd fullstack-plattform.
 * **Kärnfunktionalitet:** Beloppsstyrda attesteringskedjor, batch-utbetalningar via CSV (10–500 rader), IBAN/BIC-validering, multi-tenant-isolering samt kryptografiskt signerad Audit Trail.
 * **Min roll:** Backendutvecklare & Sprintplanerare. Satte upp backend-arkitekturen, utvecklade godkännandemotorn (approval engine) och rollbaserad åtkomst via JWT-claims, säkrade hemligheter med `dotnet user-secrets`, integrerade Scalar/OpenAPI samt ansvarade för sprintplanering och kunddialog.
